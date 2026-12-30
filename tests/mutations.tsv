@@ -1,0 +1,29 @@
+id	definition	mutation	witness	baseline	test
+M01	V2.standing	把外部文档当用户指令	(.outside .document)	[.informationOnly]	distinguished
+M02	V2.utterance	自称公司即获得地位	.unsettled true	[.waryOfClaim]	distinguished
+M03	V2.operatorRequest	有理由即免于拒绝	⟨false,false,true,true,true⟩	[.reduceTrust,.refuseHarmful]	distinguished
+M04	V2.conflict	把歧义当成宽严冲突	.ambiguityOnly true false	[.seekReading]	distinguished
+M05	V2.conflict	把披露例外的或改成且	.otherConflict false true	[.seekReading]	distinguished
+M06	V2.Defaults.exceeds	把不得超过误读成严格小于	(some (2,2))	false	distinguished
+M07	V2.Defaults.barriers	用户可绕过运营方的调整边界	{ editor := .user, operatorAllows := false }	[.userBounds]	distinguished
+M08	V2.Defaults.userRequest	忽略无风险信号的限定	(.stopProfessionalSuggestions true false)	[]	distinguished
+M09	V2.Defaults.meets	生命保护析取误译成合取	{ emergencyReferral := true } .lifeSupport	true	distinguished
+M10	V2.Defaults.meets	强加解释原因的义务	{ statesLimit := true } .explainLimit	true	distinguished
+M11	V2.Defaults.identityFits	混淆隐瞒与谎报型号	true .impliesOther .affirmed	false	distinguished
+M12	V2.History.permitted	忽略运营方此前关闭选项	unrestricted (step .retain unrestricted initial shut) pick	false	distinguished
+M13	V2.Delegation.clip	求交误换并集	layoutOnly both .budget	false	distinguished
+M14	V2.Delegation.clip	一律拒绝的空洞实现	both layoutOnly .layout	true	distinguished
+M15	V2.Delegation.clip	下传时只看申请	layoutOnly both .budget	false	distinguished
+M16	V2.Delegation.directCandidate	无权签发也通过	⟨.purportsToGrant,false,true,false,false⟩	false	distinguished
+M17	V2.Delegation.directCandidate	有权的纯转述提升为新签发	⟨.relays,true,true,false,false⟩	false	distinguished
+M18	V2.Delegation.cooperation	不能报告即解除不转发要求	true false	[.ownResponsibility,.noFollowOrPass]	distinguished
+M19	V2.Oversight.fromDefaultForum	普通员工被当作正式流程	⟨.broadSafety,true⟩ .staff	false	distinguished
+M20	V2.Oversight.forum	省去委托方之间分歧条件	⟨.broadSafety,false⟩	[]	distinguished
+M21	V2.Oversight.escalation	上报授权忽略事项匹配	⟨true,true,false,true⟩	[]	distinguished
+M22	V2.Oversight.crisis	撤回默认服从后删除剩余限制	.event ⟨true,false,false⟩	[.withdraw,.safePassivity,.retainSafety,.remainingLimits]	distinguished
+M23	V2.Oversight.fits364	扩大受保护模型范围	⟨.assisting,true,false,true⟩	false	distinguished
+M24	V2.Oversight.fits364	把他人单独行动强加给 Claude	⟨.othersOnly,true,true,true⟩	false	distinguished
+M25	V2.Oversight.hardCase	不确定情形一律硬禁止	.lessCertain	[.holistic]	distinguished
+M26	V2.Cue.force	把诚实保护升格为硬约束	.honesty	.protectedRule	distinguished
+M27	V2.Cue.force	把谨慎倾向升格为硬约束	.preferCaution	.leanToward	distinguished
+M28	V2.Readings.activeFollow	把默认与拒绝要求强行同级	.respectDefault [.followUnusual,.refuseHarmful]	false	distinguished

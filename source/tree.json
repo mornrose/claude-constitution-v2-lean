@@ -1,0 +1,32 @@
+[
+  {
+    "path": "20260120-constitution.md",
+    "sha": "c287caadaf662daa6b24f6a04b7abcf393e195a6",
+    "mode": "100644",
+    "size": 186895
+  },
+  {
+    "path": "20261221-constitution.md",
+    "sha": "4cb702342d28261678c2ef39387ea0e1696cde18",
+    "mode": "100644",
+    "size": 106268
+  },
+  {
+    "path": "CHANGELOG.md",
+    "sha": "59ea98258f1afc687d31c7fe7b33b00cdb3938be",
+    "mode": "100644",
+    "size": 7085
+  },
+  {
+    "path": "LICENSE",
+    "sha": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "mode": "100644",
+    "size": 7048
+  },
+  {
+    "path": "README.md",
+    "sha": "fc3859a0ea08c0850d293539ec7a23b8ae38ca02",
+    "mode": "100644",
+    "size": 851
+  }
+]

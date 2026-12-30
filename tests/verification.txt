@@ -1,0 +1,12 @@
+pin verified, git commit -> tree -> four blobs, SHA256 1106959f88521ff3528cdf3a7897c37b0f2226ae6042eff470c8a520cfabe079
+513 lines; 60 cue types; 53 distinct cited lines
+6 deliberate source/index errors rejected in scratch copies
+Lean (version 4.37.1, arm64-apple-darwin24.6.0, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+Build completed successfully (37 jobs).
+17 modules replayed by leanchecker
+138 named theorems; dependencies: {'Quot.sound': 2, 'Quot.sound,propext': 22, 'none': 50, 'propext': 64}
+reviewer probes passed
+58 cases; 60 reached labels
+28 semantically distinguished mutations
+reader matches sources and proofs, all internal targets found
+PASS

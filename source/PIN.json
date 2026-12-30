@@ -1,0 +1,14 @@
+{
+  "repository": "https://github.com/anthropics/claude-constitution",
+  "ref": "6ac324c75ae4c1e52c222b0a4c7ad10a2269a6f6",
+  "date": "2026-12-21T18:14:55Z",
+  "tree": "7b311fc862ee93676ee3cd246f07018cabea79ce",
+  "path": "20261221-constitution.md",
+  "blob": "4cb702342d28261678c2ef39387ea0e1696cde18",
+  "sha256": "1106959f88521ff3528cdf3a7897c37b0f2226ae6042eff470c8a520cfabe079",
+  "bytes": 106268,
+  "lines": 513,
+  "retrieved": "2026-12-31+08:00",
+  "github_api_verified": true,
+  "independently_verified_signature": false
+}

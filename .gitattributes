@@ -1,0 +1,7 @@
+* text=auto eol=lf
+source/* -text
+
+# Git signature continuations and final empty TSV columns are significant.
+source/commit.txt whitespace=-blank-at-eol
+source/lines.tsv whitespace=-blank-at-eol
+tests/cases.tsv whitespace=-blank-at-eol

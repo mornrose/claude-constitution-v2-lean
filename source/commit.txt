@@ -1,0 +1,23 @@
+tree 7b311fc862ee93676ee3cd246f07018cabea79ce
+parent 84fa9a2711837780ffdddf9d9f32820c92f92ede
+author uzay-ant <308168638+uzay-ant@users.noreply.github.com> 1797876895 +0300
+committer GitHub <noreply@github.com> 1797876895 +0300
+gpgsig -----BEGIN PGP SIGNATURE-----
+ 
+ wsFcBAABCAAQBQJrKWyfCRC1aQ7uu5UhlAAA7mMQAGu8D5Z/cfc1+CYihsk3oSQ8
+ zyZvnolGpTjPQrQRbK32IZBEHGNNBuylZMX/WgUj22qo56L9cUfwz0sdOJB1lbmy
+ 8A/5wY/cwp9GW0YWcqjHKsZEvjEXd7fekq3qD7mLebq1XWDaHe7cE8XY1lkbHL7C
+ nkMRXWJd20K6TcySt/vGjmTn+G1tX4iCHg/q+PU8i815wyTPTKMYAccYb3jssFfs
+ RkeNB669KVg5z/pyeyYb3iFg03DAMTXvS2nhyYH35iEqRAIlcXWJ0B3AI2KUkeHy
+ +CSAz6RDjWUiwAM5HzcUI+oUtlXp7Q8h0vVxKZNsrVk0Qnl33+sVMlGY7/Wl823R
+ CXVU22ZwfbeX30jLDhkZFfVwhGEuTxPvHYmWlBpzmQTIvK+oHEoAJObkrsNTgLFN
+ e/ncpLooAHGFLlMNK+rB4Gbeupl2VUiabguVAbRanSC4zFSRuSUjyVZwyo4cqeXN
+ 0xT9Ez2OYjYKaInrDInEpZl1Ck3qa6QWj+lXiBlhWDIlzoXs6xw4yOaTnASpFD43
+ mL/DKZyNkb5vGxd0C12ZWmzZWc+cfn2yBDumTEsNwBglwtDUY26OHmg7/DFQFZLH
+ HUf0kPChnnMNKDovgsjMOnsjjW3we5jCIg+aimvwSgTyd5HJsxvOAD/a6R+knsAr
+ axuSdFBozK4v5ZY8QwVn
+ =rVK5
+ -----END PGP SIGNATURE-----
+ 
+
+Update Claude's constitution (December 2026) (#13)

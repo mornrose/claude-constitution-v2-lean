@@ -1,0 +1,12 @@
+name = "claude_authority"
+version = "0.1.1"
+defaultTargets = ["Constitution"]
+
+[leanOptions]
+autoImplicit = false
+warningAsError = true
+# Keep wildcard matches free of Classical.choice on Lean 4.37.1.
+backward.match.sparseCases = false
+
+[[lean_lib]]
+name = "Constitution"
