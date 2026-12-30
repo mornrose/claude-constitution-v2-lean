@@ -2,6 +2,8 @@
 
 **研究版 0.1.1　｜　Lean 4.37.1　｜　中文导读与原始英文证据**
 
+[复现](#复现) · [引用](#引用) · [许可范围](#许可范围) · [研究分工](#研究分工)
+
 运营方可以要求课程助教只回答课程问题。它还能要求助教隐瞒哪些请求无法处理吗？这个项目用 Lean 4 研究权力来自哪里、能否转授、何时可以提出异议。
 
 本版固定了 [Anthropic 于 2026-12-21 发布的 v2 原文](https://github.com/anthropics/claude-constitution/blob/6ac324c75ae4c1e52c222b0a4c7ad10a2269a6f6/20261221-constitution.md)。形式化覆盖其中部分条款。Lean 验证了给定定义与假设下的推论，尚未证明全文一致性、完备性或实际 Claude 的合规性。本研究独立于 Anthropic，没有向实际产品发送测试请求。
@@ -19,6 +21,26 @@
 ## 研究分工
 
 项目发起人提出研究问题，选定 v2、Lean 4 及首批条款，并要求交叉审查翻译忠实性。ChatGPT 完成初版建模、证明、测试和导读，三个同模型环境的 AI 审稿代理分别复核主体权限、监督边界和数学推导，保留了 [七份审稿记录](docs/reviews/)。Codex 负责迁移至 Lean 4.37.1、复验和仓库整理。原文如何译成形式命题仍需人工判断。
+
+## 引用
+
+> mornrose（2026）。[《Claude Constitution v2 · 权力的来源与边界》](https://github.com/mornrose/claude-constitution-v2-lean)，研究版 0.1.1，Lean 4 形式化工程。
+
+[CITATION.cff](CITATION.cff) 提供软件引用信息。引用具体结论时，建议附上所用的提交 SHA 与定理全名，例如 `V2.Authority.roles_insufficient`。引用宪法原文时，请直接指向 [Anthropic 的固定版本](https://github.com/anthropics/claude-constitution/blob/6ac324c75ae4c1e52c222b0a4c7ad10a2269a6f6/20261221-constitution.md)。这些引用建议不增加许可条件。
+
+## 许可范围
+
+© 2026 mornrose。以下授权仅适用于项目贡献者有权授予的部分。各类材料分别适用下表中的条款。
+
+| 材料 | 适用许可 |
+|---|---|
+| Lean 定义与证明源码、Python 工具、测试程序、构建配置，以及导读的 HTML 模板和样式 | [Apache License 2.0](LICENSE)（`Apache-2.0`） |
+| 本 README、`docs/` 下的分析与审稿记录、中文导读与译注、`source/claims.psv` 和 `source/links.psv` 中的原创映射、行索引及 `tests/*.tsv` 中的原创案例、说明和编排 | [署名 4.0 国际版](LICENSE-DOCS)（`CC-BY-4.0`） |
+| Anthropic 的 `source/20261221-constitution.md`、`source/README.md` 和 `source/CHANGELOG.md` | 保留 [上游声明](source/README.md) 与 [CC0 1.0](source/LICENSE) |
+
+混合文件按内容区分。例如，单独提取离线导读中的 Lean 证明时适用 Apache-2.0，复用其中的中文分析时适用 CC BY 4.0，英文原文沿用 CC0。嵌在源代码中的导读正文、案例与译注也按上述文档或数据条款使用。上游 Git 元数据仅供核验。项目不对事实、数学结论本身或已属公有领域的内容主张排他权利。
+
+再分发代码时，请随附 [Apache-2.0 全文](LICENSE)，保留适用声明，并在修改过的文件中显著标明变更。分享文档或数据时，请注明 **mornrose** 和[项目来源](https://github.com/mornrose/claude-constitution-v2-lean)，附上 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 链接并标明修改情况。完整条件以各许可正文为准。
 
 ## 从 0.1.0 迁移到 0.1.1
 
@@ -76,7 +98,6 @@ lake env lean tests/Try.lean
 2. `audit` 的入口区分面向一般用户开放的主线 Claude 模型、范围未知和范围外。输出是逐查询的局部规范依据。输入代表已经解释过的事实，布尔字段省略表示确实采用声明中的值，绝不代表未知。未知请用变量或枚举相容的事实补全。`[]` 只表示当前查询没有生成依据。批次不会自动合并各条消息的指代，同案关联见 `Link`。
 3. 依赖检查覆盖主库中所有顶层 `theorem`（一行一个声明开头）。其中含辅助引理与测试，未计 `example`。不允许 `sorry`、项目公理或原生计算捷径。本版 138 条中 50 条无公理依赖、64 条仅 propext、2 条仅 Quot.sound、22 条两者均有。工程验证假设信任本地固定工具链、Python 与人工映射，不能把校验器自身当作独立验证英文含义的内核。
 4. 若有意更改译表，先更新文档和对照样例，再运行 `python3 tools/freeze.py --write`、`python3 tools/verify.py --record` 并审查差异。写入模式也会刷新导读。通常验证不需要写入模式。输入英文及上游 Git 对象有独立固定值，改动不属于刷新派生文件。
-5. 上游原文及随附材料的 CC0 声明见 [上游 README](source/README.md) 和 [source/LICENSE](source/LICENSE)。上游 Git 提交元数据仅供核验。项目新增的代码、文档和译注尚未指定对外许可。
 
 ## 上游凭据
 

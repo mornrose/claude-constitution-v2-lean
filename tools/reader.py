@@ -79,7 +79,7 @@ body{font-size:15px}.lead{font-size:16px}h2{font-size:24px}.stats{grid-template-
 """
 parts=['<!doctype html><html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Claude Constitution v2 · 权力的来源与边界</title><style>'+style+'</style>']
 add=parts.append
-add("""<nav><div><a href="#top">V2 / 01</a><a href="#roles">权限</a><a href="#path">委托</a><a href="#crisis">异议</a><a href="#reviews">复审</a><a href="#rules">译表</a><a href="#cases">案例</a><a href="#proofs">定理</a><a href="#original">英文原文</a></div></nav>
+add("""<nav><div><a href="#top">V2 / 01</a><a href="#roles">权限</a><a href="#path">委托</a><a href="#crisis">异议</a><a href="#reviews">复审</a><a href="#rules">译表</a><a href="#cases">案例</a><a href="#proofs">定理</a><a href="#original">英文原文</a><a href="#licensing">引用与许可</a></div></nav>
 <header id="top"><div class="eyebrow">CLAUDE’S CONSTITUTION　 /　 21 DEC 2026　 ·　 LEAN 4</div>
 <h1>权力的来源与边界</h1>
 <p class="lead">运营方可以让助教只回答课程问题。它还能要求助教向用户隐瞒哪些请求无法处理吗？发出指令的人没变，这两项要求的效力却有区别。</p>""")
@@ -173,7 +173,18 @@ for n,t in enumerate(lines,1):
     cls='blank' if not t else 'heading' if t.startswith('#') else ''
     back=f'<details><summary>查看 {len(P[n])} 条关联定理与引理</summary>{targets(" ".join(P[n]))}</details>' if P[n] else ''
     add(f'<div id="L{n}" class="orig {cls}"><div><a class="num" href="#L{n}">L{n}</a><br>'+''.join(f'<a class="ref" href="#C{i}">↖ {i}</a>' for i in L[n])+f'</div><div><div lang="en" class="raw">{h(t)}</div>{back}</div></div>')
-add(f"""</section></main><footer><div>独立研究版 0.1.1　·　原文 CC0　·　<a href="{pin['repository']}/blob/{pin['ref']}/{pin['path']}">上游固定提交</a>　·　<a href="#top">返回开头</a></div></footer></html>""")
+add('</section>')
+section('licensing','09 / CITATION &amp; LICENSES','引用与许可')
+add(f"""<p>mornrose（2026）。<a href="https://github.com/mornrose/claude-constitution-v2-lean">《Claude Constitution v2 · 权力的来源与边界》</a>，研究版 0.1.1，Lean 4 形式化工程。</p>
+<p>© 2026 mornrose。以下授权限于项目贡献者有权授予的部分。可在下方离线查看完整条款。</p>
+<ul>
+<li>Lean 定义、证明源码、程序、页面模板与样式采用 <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache-2.0</a>。再分发时请随附许可正文，保留适用声明并显著标明修改过的文件。</li>
+<li>中文导读、译注、原创案例及映射采用 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。分享时请注明 mornrose 与项目来源，附上许可链接并标明修改情况。</li>
+<li>Anthropic 的<a href="{pin['repository']}/blob/{pin['ref']}/{pin['path']}">宪法英文原文</a>沿用 <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>。</li>
+</ul>""")
+for path,label in [('LICENSE','Apache License 2.0'),('LICENSE-DOCS','CC BY 4.0'),('source/LICENSE','CC0 1.0')]:
+    add(f'<details class="module"><summary>{label} · 许可全文</summary><pre lang="en">{h(read(path))}</pre></details>')
+add('</section></main><footer><div>独立研究版 0.1.1　·　<a href="#licensing">引用与许可</a>　·　<a href="#top">返回开头</a></div></footer></html>')
 doc='\n'.join(parts)
 ids=re.findall(r' id="([^"]+)"',doc)
 if len(ids)!=len(set(ids)) or not set(re.findall(r'href="#([^"]+)"',doc)).issubset(ids):

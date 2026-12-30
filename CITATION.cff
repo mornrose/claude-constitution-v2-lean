@@ -1,0 +1,25 @@
+cff-version: "1.2.0"
+type: software
+title: "Claude Constitution v2 · 权力的来源与边界"
+authors:
+  - family-names: "mornrose"
+version: "0.1.1"
+date-released: "2026-12-31"
+repository-code: "https://github.com/mornrose/claude-constitution-v2-lean"
+url: "https://github.com/mornrose/claude-constitution-v2-lean"
+message: >-
+  Please cite this software using this metadata and, where helpful,
+  identify the commit and Lean theorem you used. The license field covers
+  the software. Original documentation and research data use CC BY 4.0.
+  Anthropic's constitution remains under CC0 1.0. See the README for scope.
+license: Apache-2.0
+abstract: >-
+  A Lean 4 formalization of selected provisions on authority, delegation,
+  dissent and oversight in Claude Constitution v2. The project includes
+  machine-checked proofs, counterexamples, tests and a Chinese reading guide.
+keywords:
+  - Lean 4
+  - formal verification
+  - AI governance
+  - delegation
+  - normative reasoning
